@@ -1,0 +1,40 @@
+﻿<Window x:Class="Izlozba_pasa.Forme.NewFolder.DodajPsa"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Izlozba_pasa.Forme.NewFolder"
+        mc:Ignorable="d"
+        Title="Dodaj/izmeni psa" Height="700" Width="300">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="67*"/>
+            <RowDefinition Height="217*"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="35*"/>
+            <ColumnDefinition Width="8*"/>
+        </Grid.ColumnDefinitions>
+        <Label Content="Ime Psa:" HorizontalAlignment="Left" Margin="47,41,0,0" VerticalAlignment="Top" Width="69" Height="25"/>
+        <Label Content="Pol Psa:" HorizontalAlignment="Left" Margin="47,88,0,0" VerticalAlignment="Top"/>
+        <Label Content="Rasa psa:" HorizontalAlignment="Left" Margin="50,20,0,0" VerticalAlignment="Top" Grid.Row="1"/>
+        <Label Content="Datum rodjenja psa:" HorizontalAlignment="Left" Margin="25,67,0,0" VerticalAlignment="Top" Width="116" Grid.Row="1"/>
+        <TextBox Name ="txtIme" HorizontalAlignment="Left" Margin="141,48,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120" Grid.ColumnSpan="2"/>
+        <TextBox Name ="txtPol" HorizontalAlignment="Left" Margin="141,92,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120" Grid.ColumnSpan="2"/>
+        <TextBox Name="txtRasa" HorizontalAlignment="Left" Margin="141,28,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120" Grid.ColumnSpan="2" Grid.Row="1"/>
+        <DatePicker Name ="datePicker" HorizontalAlignment="Left" Margin="140,69,0,0" VerticalAlignment="Top" Grid.ColumnSpan="2" Grid.Row="1"/>
+        <ComboBox x:Name="cbIzlozba" HorizontalAlignment="Left" Margin="140,114,0,0" VerticalAlignment="Top" Width="120" DisplayMemberPath="datumIzlozbe" SelectedValuePath="izlozbaID" Grid.ColumnSpan="2" Grid.Row="1"/>
+        <ComboBox x:Name="cbOcena" HorizontalAlignment="Left" Margin="141,159,0,0" VerticalAlignment="Top" Width="120" DisplayMemberPath="ocena" SelectedValuePath="ocenaID" Grid.ColumnSpan="2" Grid.Row="1"/>
+        <ComboBox x:Name="cbRegistracija" HorizontalAlignment="Left" Margin="142,203,0,0" VerticalAlignment="Top" Width="120" DisplayMemberPath="brojRegistracije" SelectedValuePath="registracijaID" Grid.ColumnSpan="2" Grid.Row="1"/>
+        <ComboBox x:Name="cbNagrada" HorizontalAlignment="Left" Margin="140,240,0,0" VerticalAlignment="Top" Width="120" DisplayMemberPath="naziv" SelectedValuePath="nagradaID" Grid.ColumnSpan="2" Grid.Row="1"/>
+
+        <Button Content="Sacuvaj" Click="BtnSacuvaj_Click" HorizontalAlignment="Left" Margin="47,331,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.363,-0.259" Height="23" Width="72" Grid.Row="1"/>
+        <Button Content="Otkazi" HorizontalAlignment="Left" Click="BtnOtkazi_Click" Margin="191,331,0,0" VerticalAlignment="Top" Width="71" Height="23" Grid.ColumnSpan="2" Grid.Row="1"/>
+        <Label Content="Datum izlozbe" HorizontalAlignment="Left" Margin="30,110,0,0" Grid.Row="1" VerticalAlignment="Top"/>
+        <Label Content="Ocena" HorizontalAlignment="Left" Margin="39,155,0,0" Grid.Row="1" VerticalAlignment="Top"/>
+        <Label Content="Registracija" HorizontalAlignment="Left" Margin="34,201,0,0" Grid.Row="1" VerticalAlignment="Top"/>
+        <Label Content="Label"/>
+        <Label Content="Nagrada" HorizontalAlignment="Left" Margin="41,240,0,0" Grid.Row="1" VerticalAlignment="Top"/>
+
+    </Grid>
+</Window>

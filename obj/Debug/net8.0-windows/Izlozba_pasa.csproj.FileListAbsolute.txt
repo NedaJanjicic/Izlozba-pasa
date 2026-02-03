@@ -1,0 +1,88 @@
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\obj\Debug\net8.0-windows\Izlozba_pasa_MarkupCompile.cache
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\obj\Debug\net8.0-windows\Izlozba_pasa_MarkupCompile.lref
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\obj\Debug\net8.0-windows\Forme\NewFolder1\Ocena.g.cs
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\obj\Debug\net8.0-windows\Forme\NewFolder2\Sudija.g.cs
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\obj\Debug\net8.0-windows\Forme\NewFolder3\Nagrada.g.cs
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\obj\Debug\net8.0-windows\Forme\NewFolder4\Registracija.g.cs
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\obj\Debug\net8.0-windows\Forme\NewFolder5\Izlozitelj.g.cs
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\obj\Debug\net8.0-windows\Forme\NewFolder6\Organizator.g.cs
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\obj\Debug\net8.0-windows\Forme\NewFolder7\Izlozba.g.cs
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\obj\Debug\net8.0-windows\Forme\NewFolder\DodajPsa.g.cs
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\obj\Debug\net8.0-windows\Izlozba_pasa.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\bin\Debug\net8.0-windows\Izlozba_pasa.exe
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\bin\Debug\net8.0-windows\Izlozba_pasa.deps.json
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\bin\Debug\net8.0-windows\Izlozba_pasa.runtimeconfig.json
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\bin\Debug\net8.0-windows\Izlozba_pasa.dll
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\bin\Debug\net8.0-windows\Izlozba_pasa.pdb
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\bin\Debug\net8.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\bin\Debug\net8.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\obj\Debug\net8.0-windows\Forme\NewFolder1\Ocena.baml
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\obj\Debug\net8.0-windows\Forme\NewFolder2\Sudija.baml
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\obj\Debug\net8.0-windows\Forme\NewFolder3\Nagrada.baml
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\obj\Debug\net8.0-windows\Forme\NewFolder4\Registracija.baml
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\obj\Debug\net8.0-windows\Forme\NewFolder5\Izlozitelj.baml
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\obj\Debug\net8.0-windows\Forme\NewFolder6\Organizator.baml
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\obj\Debug\net8.0-windows\Forme\NewFolder7\Izlozba.baml
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\obj\Debug\net8.0-windows\Forme\NewFolder\DodajPsa.baml
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\obj\Debug\net8.0-windows\Izlozba_pasa.g.resources
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\obj\Debug\net8.0-windows\Izlozba_pasa.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\obj\Debug\net8.0-windows\Izlozba_pasa.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\obj\Debug\net8.0-windows\Izlozba_pasa.AssemblyInfo.cs
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\obj\Debug\net8.0-windows\Izlozba_pasa.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\obj\Debug\net8.0-windows\Izlozba_pasa.csproj.CopyComplete
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\obj\Debug\net8.0-windows\Izlozba_pasa.dll
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\obj\Debug\net8.0-windows\refint\Izlozba_pasa.dll
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\obj\Debug\net8.0-windows\Izlozba_pasa.pdb
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\obj\Debug\net8.0-windows\Izlozba_pasa.genruntimeconfig.cache
+C:\Users\User\Desktop\vezbanje 1\Izlozba_pasa\Izlozba_pasa\obj\Debug\net8.0-windows\ref\Izlozba_pasa.dll
+C:\Users\User\OneDrive\Izlozba_pasa\obj\Debug\net8.0-windows\Izlozba_pasa.csproj.AssemblyReference.cache
+C:\Users\User\OneDrive\Izlozba_pasa\obj\Debug\net8.0-windows\Forme\NewFolder1\Ocena.g.cs
+C:\Users\User\OneDrive\Izlozba_pasa\obj\Debug\net8.0-windows\Forme\NewFolder2\Sudija.g.cs
+C:\Users\User\OneDrive\Izlozba_pasa\obj\Debug\net8.0-windows\Forme\NewFolder3\Nagrada.g.cs
+C:\Users\User\OneDrive\Izlozba_pasa\obj\Debug\net8.0-windows\Forme\NewFolder4\Registracija.g.cs
+C:\Users\User\OneDrive\Izlozba_pasa\obj\Debug\net8.0-windows\Forme\NewFolder5\Izlozitelj.g.cs
+C:\Users\User\OneDrive\Izlozba_pasa\obj\Debug\net8.0-windows\Forme\NewFolder6\Organizator.g.cs
+C:\Users\User\OneDrive\Izlozba_pasa\obj\Debug\net8.0-windows\Forme\NewFolder7\Izlozba.g.cs
+C:\Users\User\OneDrive\Izlozba_pasa\obj\Debug\net8.0-windows\Forme\NewFolder\DodajPsa.g.cs
+C:\Users\User\OneDrive\Izlozba_pasa\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\User\OneDrive\Izlozba_pasa\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\User\OneDrive\Izlozba_pasa\obj\Debug\net8.0-windows\Izlozba_pasa_MarkupCompile.cache
+C:\Users\User\OneDrive\Izlozba_pasa\obj\Debug\net8.0-windows\Izlozba_pasa_MarkupCompile.lref
+C:\Users\User\OneDrive\Izlozba_pasa\obj\Debug\net8.0-windows\Izlozba_pasa.dll
+C:\Users\User\OneDrive\Izlozba_pasa\obj\Debug\net8.0-windows\refint\Izlozba_pasa.dll
+C:\Users\User\OneDrive\Izlozba_pasa\obj\Debug\net8.0-windows\Izlozba_pasa.pdb
+C:\Users\User\OneDrive\Izlozba_pasa\bin\Debug\net8.0-windows\Izlozba_pasa.exe
+C:\Users\User\OneDrive\Izlozba_pasa\bin\Debug\net8.0-windows\Izlozba_pasa.deps.json
+C:\Users\User\OneDrive\Izlozba_pasa\bin\Debug\net8.0-windows\Izlozba_pasa.runtimeconfig.json
+C:\Users\User\OneDrive\Izlozba_pasa\bin\Debug\net8.0-windows\Izlozba_pasa.dll
+C:\Users\User\OneDrive\Izlozba_pasa\bin\Debug\net8.0-windows\Izlozba_pasa.pdb
+C:\Users\User\OneDrive\Izlozba_pasa\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\User\OneDrive\Izlozba_pasa\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\User\OneDrive\Izlozba_pasa\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\User\OneDrive\Izlozba_pasa\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\User\OneDrive\Izlozba_pasa\bin\Debug\net8.0-windows\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\User\OneDrive\Izlozba_pasa\bin\Debug\net8.0-windows\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\User\OneDrive\Izlozba_pasa\obj\Debug\net8.0-windows\Forme\NewFolder1\Ocena.baml
+C:\Users\User\OneDrive\Izlozba_pasa\obj\Debug\net8.0-windows\Forme\NewFolder2\Sudija.baml
+C:\Users\User\OneDrive\Izlozba_pasa\obj\Debug\net8.0-windows\Forme\NewFolder3\Nagrada.baml
+C:\Users\User\OneDrive\Izlozba_pasa\obj\Debug\net8.0-windows\Forme\NewFolder4\Registracija.baml
+C:\Users\User\OneDrive\Izlozba_pasa\obj\Debug\net8.0-windows\Forme\NewFolder5\Izlozitelj.baml
+C:\Users\User\OneDrive\Izlozba_pasa\obj\Debug\net8.0-windows\Forme\NewFolder6\Organizator.baml
+C:\Users\User\OneDrive\Izlozba_pasa\obj\Debug\net8.0-windows\Forme\NewFolder7\Izlozba.baml
+C:\Users\User\OneDrive\Izlozba_pasa\obj\Debug\net8.0-windows\Forme\NewFolder\DodajPsa.baml
+C:\Users\User\OneDrive\Izlozba_pasa\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\User\OneDrive\Izlozba_pasa\obj\Debug\net8.0-windows\Izlozba_pasa.g.resources
+C:\Users\User\OneDrive\Izlozba_pasa\obj\Debug\net8.0-windows\Izlozba_pasa.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\OneDrive\Izlozba_pasa\obj\Debug\net8.0-windows\Izlozba_pasa.AssemblyInfoInputs.cache
+C:\Users\User\OneDrive\Izlozba_pasa\obj\Debug\net8.0-windows\Izlozba_pasa.AssemblyInfo.cs
+C:\Users\User\OneDrive\Izlozba_pasa\obj\Debug\net8.0-windows\Izlozba_pasa.csproj.CoreCompileInputs.cache
+C:\Users\User\OneDrive\Izlozba_pasa\obj\Debug\net8.0-windows\Izlozba_pasa.csproj.CopyComplete
+C:\Users\User\OneDrive\Izlozba_pasa\obj\Debug\net8.0-windows\Izlozba_pasa.genruntimeconfig.cache
+C:\Users\User\OneDrive\Izlozba_pasa\obj\Debug\net8.0-windows\ref\Izlozba_pasa.dll
